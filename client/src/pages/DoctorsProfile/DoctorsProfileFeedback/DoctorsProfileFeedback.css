@@ -1,0 +1,138 @@
+/* Bottom Split Feedback Frame Section */
+.split-feedback-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.reviews-block, .contact-sidebar-card {
+    background: white;
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.01);
+}
+
+.reviews-block h3, .contact-sidebar-card h3 {
+    color: #0f172a;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.review-item {
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.review-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.review-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.review-meta .stars {
+    color: #fbbf24;
+    font-weight: bold;
+}
+
+.review-meta .time-stamp {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.review-item p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Contact Sidebar Card Element styling */
+.contact-sidebar-card {
+    background-color: #1e293b;
+    color: white;
+    align-self: flex-start;
+}
+
+.contact-sidebar-card h3 {
+    color: white;
+}
+
+.contact-line {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.contact-line .icon {
+    background: rgba(255,255,255,0.1);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+}
+@media (max-width: 1024px) {
+    .split-feedback-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* --- Review form additions --- */
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.review-form label {
+    font-size: 13px;
+    color: #475569;
+    font-weight: 600;
+}
+
+.review-form select,
+.review-form textarea {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.review-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.review-form button {
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+}
+
+.review-login-hint {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.form-error {
+    color: #c0392b;
+    background: #fdecea;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}

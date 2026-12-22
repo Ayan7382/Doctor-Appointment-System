@@ -1,0 +1,13 @@
+.doctors-platform {
+    background: linear-gradient(180deg, #e0f2fe 0%, #ffffff 600px);
+    padding: 60px 8% 80px 8%;
+}
+.doctors-status {
+    text-align: center;
+    padding: 40px 0;
+    color: #64748b;
+    font-weight: 600;
+}
+.doctors-status.doctors-error {
+    color: #c0392b;
+}

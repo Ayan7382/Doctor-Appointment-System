@@ -1,0 +1,1862 @@
+[
+  {
+    "name": "Dr. Sarah Patel",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Failure",
+    "department": "Cardiology",
+    "experienceYears": 2,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "MD, Harvard Medical School",
+      "MD, Johns Hopkins University"
+    ],
+    "specializations": [
+      "Preventive Cardiology",
+      "Heart Failure"
+    ],
+    "publications": "Author of 5+ peer-reviewed articles in cardiology.",
+    "email": "sarah.patel0@nuvica.med",
+    "phone": "+15551000000",
+    "address": "100 Health Avenue, Wellness City",
+    "location": "Downtown Medical Center",
+    "consultationFee": 60,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Liam Okafor",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Headache Medicine",
+    "department": "Neurology",
+    "experienceYears": 3,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "MD, Johns Hopkins University",
+      "MD, Stanford University"
+    ],
+    "specializations": [
+      "Stroke Care",
+      "Headache Medicine"
+    ],
+    "publications": "",
+    "email": "liam.okafor1@nuvica.med",
+    "phone": "+15551000137",
+    "address": "101 Health Avenue, Wellness City",
+    "location": "Nuvica North Wing",
+    "consultationFee": 70,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Aisha Hassan",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Diabetes & Metabolism",
+    "department": "Endocrinology",
+    "experienceYears": 4,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, Stanford University",
+      "MD, University of Toronto"
+    ],
+    "specializations": [
+      "Bone Health",
+      "Diabetes & Metabolism"
+    ],
+    "publications": "",
+    "email": "aisha.hassan2@nuvica.med",
+    "phone": "+15551000274",
+    "address": "102 Health Avenue, Wellness City",
+    "location": "Nuvica South Campus",
+    "consultationFee": 80,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Maria Nguyen",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Liver Disease",
+    "department": "Gastroenterology",
+    "experienceYears": 5,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, University of Toronto",
+      "MD, Charité Berlin"
+    ],
+    "specializations": [
+      "Digestive Health",
+      "Liver Disease"
+    ],
+    "publications": "Author of 8+ peer-reviewed articles in gastroenterology.",
+    "email": "maria.nguyen3@nuvica.med",
+    "phone": "+15551000411",
+    "address": "103 Health Avenue, Wellness City",
+    "location": "Nuvica Wellness Clinic",
+    "consultationFee": 90,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. James Haddad",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Hypertension",
+    "department": "Nephrology",
+    "experienceYears": 6,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, Charité Berlin",
+      "MD, UCLA"
+    ],
+    "specializations": [
+      "Dialysis Management",
+      "Hypertension"
+    ],
+    "publications": "",
+    "email": "james.haddad4@nuvica.med",
+    "phone": "+15551000548",
+    "address": "104 Health Avenue, Wellness City",
+    "location": "Nuvica Neuroscience Center",
+    "consultationFee": 100,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Elena Ibrahim",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Geriatric Care",
+    "department": "General",
+    "experienceYears": 7,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "MD, UCLA",
+      "MD, Karolinska Institute"
+    ],
+    "specializations": [
+      "Wellness Medicine",
+      "Geriatric Care"
+    ],
+    "publications": "",
+    "email": "elena.ibrahim5@nuvica.med",
+    "phone": "+15551000685",
+    "address": "105 Health Avenue, Wellness City",
+    "location": "Nuvica Renal Center",
+    "consultationFee": 110,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Noah Park",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Surgery",
+    "department": "Cardiology",
+    "experienceYears": 8,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "MD, Karolinska Institute",
+      "MD, University of Tokyo"
+    ],
+    "specializations": [
+      "Arrhythmia Management",
+      "Heart Surgery"
+    ],
+    "publications": "Author of 11+ peer-reviewed articles in cardiology.",
+    "email": "noah.park6@nuvica.med",
+    "phone": "+15551000822",
+    "address": "106 Health Avenue, Wellness City",
+    "location": "Riverside Health Complex",
+    "consultationFee": 120,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Fatima Osei",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Epilepsy",
+    "department": "Neurology",
+    "experienceYears": 9,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "MD, University of Tokyo",
+      "MD, University College London"
+    ],
+    "specializations": [
+      "Movement Disorders",
+      "Epilepsy"
+    ],
+    "publications": "",
+    "email": "fatima.osei7@nuvica.med",
+    "phone": "+15551000959",
+    "address": "107 Health Avenue, Wellness City",
+    "location": "Lakeside Clinic",
+    "consultationFee": 130,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Ethan Popescu",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Pediatric Endocrinology",
+    "department": "Endocrinology",
+    "experienceYears": 10,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, University College London",
+      "MD, All India Institute of Medical Sciences"
+    ],
+    "specializations": [
+      "Thyroid Disorders",
+      "Pediatric Endocrinology"
+    ],
+    "publications": "",
+    "email": "ethan.popescu8@nuvica.med",
+    "phone": "+15551001096",
+    "address": "108 Health Avenue, Wellness City",
+    "location": "Central Nuvica Tower",
+    "consultationFee": 140,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Priya Fischer",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Endoscopic Surgery",
+    "department": "Gastroenterology",
+    "experienceYears": 11,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, All India Institute of Medical Sciences",
+      "Fellowship, Cleveland Clinic"
+    ],
+    "specializations": [
+      "IBD Management",
+      "Endoscopic Surgery"
+    ],
+    "publications": "Author of 14+ peer-reviewed articles in gastroenterology.",
+    "email": "priya.fischer9@nuvica.med",
+    "phone": "+15551001233",
+    "address": "109 Health Avenue, Wellness City",
+    "location": "Eastview Medical Plaza",
+    "consultationFee": 150,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Daniel Sato",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Kidney Care",
+    "department": "Nephrology",
+    "experienceYears": 12,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "Fellowship, Cleveland Clinic",
+      "Fellowship, Mayo Clinic"
+    ],
+    "specializations": [
+      "Chronic Kidney Disease",
+      "Kidney Care"
+    ],
+    "publications": "",
+    "email": "daniel.sato10@nuvica.med",
+    "phone": "+15551001370",
+    "address": "110 Health Avenue, Wellness City",
+    "location": "Downtown Medical Center",
+    "consultationFee": 160,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Sofia Bianchi",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Chronic Disease Management",
+    "department": "General",
+    "experienceYears": 13,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "Fellowship, Mayo Clinic",
+      "Residency, Massachusetts General Hospital"
+    ],
+    "specializations": [
+      "Preventive Care",
+      "Chronic Disease Management"
+    ],
+    "publications": "",
+    "email": "sofia.bianchi11@nuvica.med",
+    "phone": "+15551001507",
+    "address": "111 Health Avenue, Wellness City",
+    "location": "Nuvica North Wing",
+    "consultationFee": 170,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Michael Dubois",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Failure",
+    "department": "Cardiology",
+    "experienceYears": 14,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "Residency, Massachusetts General Hospital",
+      "MD, Harvard Medical School"
+    ],
+    "specializations": [
+      "Preventive Cardiology",
+      "Heart Failure"
+    ],
+    "publications": "Author of 17+ peer-reviewed articles in cardiology.",
+    "email": "michael.dubois12@nuvica.med",
+    "phone": "+15551001644",
+    "address": "112 Health Avenue, Wellness City",
+    "location": "Nuvica South Campus",
+    "consultationFee": 60,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Layla Kowalczyk",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Headache Medicine",
+    "department": "Neurology",
+    "experienceYears": 15,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "MD, Harvard Medical School",
+      "MD, Johns Hopkins University"
+    ],
+    "specializations": [
+      "Stroke Care",
+      "Headache Medicine"
+    ],
+    "publications": "",
+    "email": "layla.kowalczyk13@nuvica.med",
+    "phone": "+15551001781",
+    "address": "113 Health Avenue, Wellness City",
+    "location": "Nuvica Wellness Clinic",
+    "consultationFee": 70,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. William Novotny",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Diabetes & Metabolism",
+    "department": "Endocrinology",
+    "experienceYears": 16,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, Johns Hopkins University",
+      "MD, Stanford University"
+    ],
+    "specializations": [
+      "Bone Health",
+      "Diabetes & Metabolism"
+    ],
+    "publications": "",
+    "email": "william.novotny14@nuvica.med",
+    "phone": "+15551001918",
+    "address": "114 Health Avenue, Wellness City",
+    "location": "Nuvica Neuroscience Center",
+    "consultationFee": 80,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Grace Schmidt",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Liver Disease",
+    "department": "Gastroenterology",
+    "experienceYears": 17,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, Stanford University",
+      "MD, University of Toronto"
+    ],
+    "specializations": [
+      "Digestive Health",
+      "Liver Disease"
+    ],
+    "publications": "Author of 20+ peer-reviewed articles in gastroenterology.",
+    "email": "grace.schmidt15@nuvica.med",
+    "phone": "+15551002055",
+    "address": "115 Health Avenue, Wellness City",
+    "location": "Nuvica Renal Center",
+    "consultationFee": 90,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Benjamin Mensah",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Hypertension",
+    "department": "Nephrology",
+    "experienceYears": 18,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, University of Toronto",
+      "MD, Charité Berlin"
+    ],
+    "specializations": [
+      "Dialysis Management",
+      "Hypertension"
+    ],
+    "publications": "",
+    "email": "benjamin.mensah16@nuvica.med",
+    "phone": "+15551002192",
+    "address": "116 Health Avenue, Wellness City",
+    "location": "Riverside Health Complex",
+    "consultationFee": 100,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Amara Khan",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Geriatric Care",
+    "department": "General",
+    "experienceYears": 19,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "MD, Charité Berlin",
+      "MD, UCLA"
+    ],
+    "specializations": [
+      "Wellness Medicine",
+      "Geriatric Care"
+    ],
+    "publications": "",
+    "email": "amara.khan17@nuvica.med",
+    "phone": "+15551002329",
+    "address": "117 Health Avenue, Wellness City",
+    "location": "Lakeside Clinic",
+    "consultationFee": 110,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Lucas Petrova",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Surgery",
+    "department": "Cardiology",
+    "experienceYears": 20,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "MD, UCLA",
+      "MD, Karolinska Institute"
+    ],
+    "specializations": [
+      "Arrhythmia Management",
+      "Heart Surgery"
+    ],
+    "publications": "Author of 23+ peer-reviewed articles in cardiology.",
+    "email": "lucas.petrova18@nuvica.med",
+    "phone": "+15551002466",
+    "address": "118 Health Avenue, Wellness City",
+    "location": "Central Nuvica Tower",
+    "consultationFee": 120,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Hana Rossi",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Epilepsy",
+    "department": "Neurology",
+    "experienceYears": 21,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "MD, Karolinska Institute",
+      "MD, University of Tokyo"
+    ],
+    "specializations": [
+      "Movement Disorders",
+      "Epilepsy"
+    ],
+    "publications": "",
+    "email": "hana.rossi19@nuvica.med",
+    "phone": "+15551002603",
+    "address": "119 Health Avenue, Wellness City",
+    "location": "Eastview Medical Plaza",
+    "consultationFee": 130,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Henry Muller",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Pediatric Endocrinology",
+    "department": "Endocrinology",
+    "experienceYears": 22,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, University of Tokyo",
+      "MD, University College London"
+    ],
+    "specializations": [
+      "Thyroid Disorders",
+      "Pediatric Endocrinology"
+    ],
+    "publications": "",
+    "email": "henry.muller20@nuvica.med",
+    "phone": "+15551002740",
+    "address": "120 Health Avenue, Wellness City",
+    "location": "Downtown Medical Center",
+    "consultationFee": 140,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Zara Bennett",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Endoscopic Surgery",
+    "department": "Gastroenterology",
+    "experienceYears": 23,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, University College London",
+      "MD, All India Institute of Medical Sciences"
+    ],
+    "specializations": [
+      "IBD Management",
+      "Endoscopic Surgery"
+    ],
+    "publications": "Author of 6+ peer-reviewed articles in gastroenterology.",
+    "email": "zara.bennett21@nuvica.med",
+    "phone": "+15551002877",
+    "address": "121 Health Avenue, Wellness City",
+    "location": "Nuvica North Wing",
+    "consultationFee": 150,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Alexander Tanaka",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Kidney Care",
+    "department": "Nephrology",
+    "experienceYears": 24,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, All India Institute of Medical Sciences",
+      "Fellowship, Cleveland Clinic"
+    ],
+    "specializations": [
+      "Chronic Kidney Disease",
+      "Kidney Care"
+    ],
+    "publications": "",
+    "email": "alexander.tanaka22@nuvica.med",
+    "phone": "+15551003014",
+    "address": "122 Health Avenue, Wellness City",
+    "location": "Nuvica South Campus",
+    "consultationFee": 160,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Mei Novak",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Chronic Disease Management",
+    "department": "General",
+    "experienceYears": 25,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "Fellowship, Cleveland Clinic",
+      "Fellowship, Mayo Clinic"
+    ],
+    "specializations": [
+      "Preventive Care",
+      "Chronic Disease Management"
+    ],
+    "publications": "",
+    "email": "mei.novak23@nuvica.med",
+    "phone": "+15551003151",
+    "address": "123 Health Avenue, Wellness City",
+    "location": "Nuvica Wellness Clinic",
+    "consultationFee": 170,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. David Andersson",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Failure",
+    "department": "Cardiology",
+    "experienceYears": 26,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "Fellowship, Mayo Clinic",
+      "Residency, Massachusetts General Hospital"
+    ],
+    "specializations": [
+      "Preventive Cardiology",
+      "Heart Failure"
+    ],
+    "publications": "Author of 9+ peer-reviewed articles in cardiology.",
+    "email": "david.andersson24@nuvica.med",
+    "phone": "+15551003288",
+    "address": "124 Health Avenue, Wellness City",
+    "location": "Nuvica Neuroscience Center",
+    "consultationFee": 60,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Ingrid Reyes",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Headache Medicine",
+    "department": "Neurology",
+    "experienceYears": 2,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "Residency, Massachusetts General Hospital",
+      "MD, Harvard Medical School"
+    ],
+    "specializations": [
+      "Stroke Care",
+      "Headache Medicine"
+    ],
+    "publications": "",
+    "email": "ingrid.reyes25@nuvica.med",
+    "phone": "+15551003425",
+    "address": "125 Health Avenue, Wellness City",
+    "location": "Nuvica Renal Center",
+    "consultationFee": 70,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Samuel Moreno",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Diabetes & Metabolism",
+    "department": "Endocrinology",
+    "experienceYears": 3,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, Harvard Medical School",
+      "MD, Johns Hopkins University"
+    ],
+    "specializations": [
+      "Bone Health",
+      "Diabetes & Metabolism"
+    ],
+    "publications": "",
+    "email": "samuel.moreno26@nuvica.med",
+    "phone": "+15551003562",
+    "address": "126 Health Avenue, Wellness City",
+    "location": "Riverside Health Complex",
+    "consultationFee": 80,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Chidi Kaur",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Liver Disease",
+    "department": "Gastroenterology",
+    "experienceYears": 4,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, Johns Hopkins University",
+      "MD, Stanford University"
+    ],
+    "specializations": [
+      "Digestive Health",
+      "Liver Disease"
+    ],
+    "publications": "Author of 12+ peer-reviewed articles in gastroenterology.",
+    "email": "chidi.kaur27@nuvica.med",
+    "phone": "+15551003699",
+    "address": "127 Health Avenue, Wellness City",
+    "location": "Lakeside Clinic",
+    "consultationFee": 90,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Oliver Larsen",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Hypertension",
+    "department": "Nephrology",
+    "experienceYears": 5,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, Stanford University",
+      "MD, University of Toronto"
+    ],
+    "specializations": [
+      "Dialysis Management",
+      "Hypertension"
+    ],
+    "publications": "",
+    "email": "oliver.larsen28@nuvica.med",
+    "phone": "+15551003836",
+    "address": "128 Health Avenue, Wellness City",
+    "location": "Central Nuvica Tower",
+    "consultationFee": 100,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Ana Adams",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Geriatric Care",
+    "department": "General",
+    "experienceYears": 6,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "MD, University of Toronto",
+      "MD, Charité Berlin"
+    ],
+    "specializations": [
+      "Wellness Medicine",
+      "Geriatric Care"
+    ],
+    "publications": "",
+    "email": "ana.adams29@nuvica.med",
+    "phone": "+15551003973",
+    "address": "129 Health Avenue, Wellness City",
+    "location": "Eastview Medical Plaza",
+    "consultationFee": 110,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Thomas Alvi",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Surgery",
+    "department": "Cardiology",
+    "experienceYears": 7,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "MD, Charité Berlin",
+      "MD, UCLA"
+    ],
+    "specializations": [
+      "Arrhythmia Management",
+      "Heart Surgery"
+    ],
+    "publications": "Author of 15+ peer-reviewed articles in cardiology.",
+    "email": "thomas.alvi30@nuvica.med",
+    "phone": "+15551004110",
+    "address": "130 Health Avenue, Wellness City",
+    "location": "Downtown Medical Center",
+    "consultationFee": 120,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Yuki Barros",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Epilepsy",
+    "department": "Neurology",
+    "experienceYears": 8,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "MD, UCLA",
+      "MD, Karolinska Institute"
+    ],
+    "specializations": [
+      "Movement Disorders",
+      "Epilepsy"
+    ],
+    "publications": "",
+    "email": "yuki.barros31@nuvica.med",
+    "phone": "+15551004247",
+    "address": "131 Health Avenue, Wellness City",
+    "location": "Nuvica North Wing",
+    "consultationFee": 130,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Joseph Okonkwo",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Pediatric Endocrinology",
+    "department": "Endocrinology",
+    "experienceYears": 9,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, Karolinska Institute",
+      "MD, University of Tokyo"
+    ],
+    "specializations": [
+      "Thyroid Disorders",
+      "Pediatric Endocrinology"
+    ],
+    "publications": "",
+    "email": "joseph.okonkwo32@nuvica.med",
+    "phone": "+15551004384",
+    "address": "132 Health Avenue, Wellness City",
+    "location": "Nuvica South Campus",
+    "consultationFee": 140,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Nadia Chen",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Endoscopic Surgery",
+    "department": "Gastroenterology",
+    "experienceYears": 10,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, University of Tokyo",
+      "MD, University College London"
+    ],
+    "specializations": [
+      "IBD Management",
+      "Endoscopic Surgery"
+    ],
+    "publications": "Author of 18+ peer-reviewed articles in gastroenterology.",
+    "email": "nadia.chen33@nuvica.med",
+    "phone": "+15551004521",
+    "address": "133 Health Avenue, Wellness City",
+    "location": "Nuvica Wellness Clinic",
+    "consultationFee": 150,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Andrew Garcia",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Kidney Care",
+    "department": "Nephrology",
+    "experienceYears": 11,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, University College London",
+      "MD, All India Institute of Medical Sciences"
+    ],
+    "specializations": [
+      "Chronic Kidney Disease",
+      "Kidney Care"
+    ],
+    "publications": "",
+    "email": "andrew.garcia34@nuvica.med",
+    "phone": "+15551004658",
+    "address": "134 Health Avenue, Wellness City",
+    "location": "Nuvica Neuroscience Center",
+    "consultationFee": 160,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Elif Kim",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Chronic Disease Management",
+    "department": "General",
+    "experienceYears": 12,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "MD, All India Institute of Medical Sciences",
+      "Fellowship, Cleveland Clinic"
+    ],
+    "specializations": [
+      "Preventive Care",
+      "Chronic Disease Management"
+    ],
+    "publications": "",
+    "email": "elif.kim35@nuvica.med",
+    "phone": "+15551004795",
+    "address": "135 Health Avenue, Wellness City",
+    "location": "Nuvica Renal Center",
+    "consultationFee": 170,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Matthew Sharma",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Failure",
+    "department": "Cardiology",
+    "experienceYears": 13,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "Fellowship, Cleveland Clinic",
+      "Fellowship, Mayo Clinic"
+    ],
+    "specializations": [
+      "Preventive Cardiology",
+      "Heart Failure"
+    ],
+    "publications": "Author of 21+ peer-reviewed articles in cardiology.",
+    "email": "matthew.sharma36@nuvica.med",
+    "phone": "+15551004932",
+    "address": "136 Health Avenue, Wellness City",
+    "location": "Riverside Health Complex",
+    "consultationFee": 60,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Ines Johnson",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Headache Medicine",
+    "department": "Neurology",
+    "experienceYears": 14,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "Fellowship, Mayo Clinic",
+      "Residency, Massachusetts General Hospital"
+    ],
+    "specializations": [
+      "Stroke Care",
+      "Headache Medicine"
+    ],
+    "publications": "",
+    "email": "ines.johnson37@nuvica.med",
+    "phone": "+15551005069",
+    "address": "137 Health Avenue, Wellness City",
+    "location": "Lakeside Clinic",
+    "consultationFee": 70,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Christopher Kowalski",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Diabetes & Metabolism",
+    "department": "Endocrinology",
+    "experienceYears": 15,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "Residency, Massachusetts General Hospital",
+      "MD, Harvard Medical School"
+    ],
+    "specializations": [
+      "Bone Health",
+      "Diabetes & Metabolism"
+    ],
+    "publications": "",
+    "email": "christopher.kowalski38@nuvica.med",
+    "phone": "+15551005206",
+    "address": "138 Health Avenue, Wellness City",
+    "location": "Central Nuvica Tower",
+    "consultationFee": 80,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Ola Silva",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Liver Disease",
+    "department": "Gastroenterology",
+    "experienceYears": 16,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, Harvard Medical School",
+      "MD, Johns Hopkins University"
+    ],
+    "specializations": [
+      "Digestive Health",
+      "Liver Disease"
+    ],
+    "publications": "Author of 24+ peer-reviewed articles in gastroenterology.",
+    "email": "ola.silva39@nuvica.med",
+    "phone": "+15551005343",
+    "address": "139 Health Avenue, Wellness City",
+    "location": "Eastview Medical Plaza",
+    "consultationFee": 90,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Nathan Zhang",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Hypertension",
+    "department": "Nephrology",
+    "experienceYears": 17,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, Johns Hopkins University",
+      "MD, Stanford University"
+    ],
+    "specializations": [
+      "Dialysis Management",
+      "Hypertension"
+    ],
+    "publications": "",
+    "email": "nathan.zhang40@nuvica.med",
+    "phone": "+15551005480",
+    "address": "140 Health Avenue, Wellness City",
+    "location": "Downtown Medical Center",
+    "consultationFee": 100,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Sana Costa",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Geriatric Care",
+    "department": "General",
+    "experienceYears": 18,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "MD, Stanford University",
+      "MD, University of Toronto"
+    ],
+    "specializations": [
+      "Wellness Medicine",
+      "Geriatric Care"
+    ],
+    "publications": "",
+    "email": "sana.costa41@nuvica.med",
+    "phone": "+15551005617",
+    "address": "141 Health Avenue, Wellness City",
+    "location": "Nuvica North Wing",
+    "consultationFee": 110,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Ryan Adeyemi",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Surgery",
+    "department": "Cardiology",
+    "experienceYears": 19,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "MD, University of Toronto",
+      "MD, Charité Berlin"
+    ],
+    "specializations": [
+      "Arrhythmia Management",
+      "Heart Surgery"
+    ],
+    "publications": "Author of 7+ peer-reviewed articles in cardiology.",
+    "email": "ryan.adeyemi42@nuvica.med",
+    "phone": "+15551005754",
+    "address": "142 Health Avenue, Wellness City",
+    "location": "Nuvica South Campus",
+    "consultationFee": 120,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Petra Wright",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Epilepsy",
+    "department": "Neurology",
+    "experienceYears": 20,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "MD, Charité Berlin",
+      "MD, UCLA"
+    ],
+    "specializations": [
+      "Movement Disorders",
+      "Epilepsy"
+    ],
+    "publications": "",
+    "email": "petra.wright43@nuvica.med",
+    "phone": "+15551005891",
+    "address": "143 Health Avenue, Wellness City",
+    "location": "Nuvica Wellness Clinic",
+    "consultationFee": 130,
+    "rating": 4.4,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Adam Demir",
+    "specialization": "Thyroid Specialist",
+    "subSpecialty": "Pediatric Endocrinology",
+    "department": "Endocrinology",
+    "experienceYears": 21,
+    "image": "",
+    "bio": "Helps patients manage hormonal and metabolic health for long-term wellbeing.",
+    "education": [
+      "MD, UCLA",
+      "MD, Karolinska Institute"
+    ],
+    "specializations": [
+      "Thyroid Disorders",
+      "Pediatric Endocrinology"
+    ],
+    "publications": "",
+    "email": "adam.demir44@nuvica.med",
+    "phone": "+15551006028",
+    "address": "144 Health Avenue, Wellness City",
+    "location": "Nuvica Neuroscience Center",
+    "consultationFee": 140,
+    "rating": 4.5,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Amina Ferreira",
+    "specialization": "Gastroenterologist",
+    "subSpecialty": "Endoscopic Surgery",
+    "department": "Gastroenterology",
+    "experienceYears": 22,
+    "image": "",
+    "bio": "Specializes in digestive health with an emphasis on minimally invasive care.",
+    "education": [
+      "MD, Karolinska Institute",
+      "MD, University of Tokyo"
+    ],
+    "specializations": [
+      "IBD Management",
+      "Endoscopic Surgery"
+    ],
+    "publications": "Author of 10+ peer-reviewed articles in gastroenterology.",
+    "email": "amina.ferreira45@nuvica.med",
+    "phone": "+15551006165",
+    "address": "145 Health Avenue, Wellness City",
+    "location": "Nuvica Renal Center",
+    "consultationFee": 150,
+    "rating": 4.6,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Victor Diallo",
+    "specialization": "Dialysis Specialist",
+    "subSpecialty": "Kidney Care",
+    "department": "Nephrology",
+    "experienceYears": 23,
+    "image": "",
+    "bio": "Committed to preserving kidney function and guiding patients through chronic care.",
+    "education": [
+      "MD, University of Tokyo",
+      "MD, University College London"
+    ],
+    "specializations": [
+      "Chronic Kidney Disease",
+      "Kidney Care"
+    ],
+    "publications": "",
+    "email": "victor.diallo46@nuvica.med",
+    "phone": "+15551006302",
+    "address": "146 Health Avenue, Wellness City",
+    "location": "Riverside Health Complex",
+    "consultationFee": 160,
+    "rating": 4.7,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Lena Meyer",
+    "specialization": "Primary Care Physician",
+    "subSpecialty": "Chronic Disease Management",
+    "department": "General",
+    "experienceYears": 24,
+    "image": "",
+    "bio": "Provides comprehensive primary care focused on prevention and whole-person wellness.",
+    "education": [
+      "MD, University College London",
+      "MD, All India Institute of Medical Sciences"
+    ],
+    "specializations": [
+      "Preventive Care",
+      "Chronic Disease Management"
+    ],
+    "publications": "",
+    "email": "lena.meyer47@nuvica.med",
+    "phone": "+15551006439",
+    "address": "147 Health Avenue, Wellness City",
+    "location": "Lakeside Clinic",
+    "consultationFee": 170,
+    "rating": 4.8,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Isaac Rahman",
+    "specialization": "Cardiologist",
+    "subSpecialty": "Heart Failure",
+    "department": "Cardiology",
+    "experienceYears": 25,
+    "image": "",
+    "bio": "Dedicated to advancing heart health through personalized, evidence-based cardiac care.",
+    "education": [
+      "MD, All India Institute of Medical Sciences",
+      "Fellowship, Cleveland Clinic"
+    ],
+    "specializations": [
+      "Preventive Cardiology",
+      "Heart Failure"
+    ],
+    "publications": "Author of 13+ peer-reviewed articles in cardiology.",
+    "email": "isaac.rahman48@nuvica.med",
+    "phone": "+15551006576",
+    "address": "148 Health Avenue, Wellness City",
+    "location": "Central Nuvica Tower",
+    "consultationFee": 60,
+    "rating": 4.9,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "08:00",
+      "end": "16:00"
+    },
+    "slotDurationMinutes": 30,
+    "reviews": []
+  },
+  {
+    "name": "Dr. Tara Lindqvist",
+    "specialization": "Pediatric Neurologist",
+    "subSpecialty": "Headache Medicine",
+    "department": "Neurology",
+    "experienceYears": 26,
+    "image": "",
+    "bio": "Focused on precise diagnosis and compassionate treatment of complex neurological conditions.",
+    "education": [
+      "Fellowship, Cleveland Clinic",
+      "Fellowship, Mayo Clinic"
+    ],
+    "specializations": [
+      "Stroke Care",
+      "Headache Medicine"
+    ],
+    "publications": "",
+    "email": "tara.lindqvist49@nuvica.med",
+    "phone": "+15551006713",
+    "address": "149 Health Avenue, Wellness City",
+    "location": "Eastview Medical Plaza",
+    "consultationFee": 70,
+    "rating": 4.3,
+    "workingDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "workingHours": {
+      "start": "09:00",
+      "end": "17:00"
+    },
+    "slotDurationMinutes": 60,
+    "reviews": []
+  }
+]

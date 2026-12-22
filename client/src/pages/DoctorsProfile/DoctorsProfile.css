@@ -1,0 +1,13 @@
+.doctor-profile-container {
+    padding: 40px 8% 80px 8%;
+    background-color: #f3f7fa;
+}
+.profile-status {
+    text-align: center;
+    padding: 60px 0;
+    color: #64748b;
+    font-weight: 600;
+}
+.profile-status.profile-error {
+    color: #c0392b;
+}

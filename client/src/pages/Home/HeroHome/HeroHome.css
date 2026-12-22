@@ -1,0 +1,119 @@
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 8%;
+    gap: 40px;
+    background: linear-gradient(180deg, #e0f2fe 0%, #f3f7fa 100%);
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.badge {
+    background-color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 54px;
+    color: #0f172a;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #64748b;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+.hero-content-link-button{
+    text-decoration: none;
+}
+.hero-images {
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+
+.doctor-main {
+    width: 260px;
+    height: 360px;
+    border-radius: 150px 150px 20px 20px;
+    position: relative;
+}
+
+.home-img-placeholder {
+    height: 100%;
+    border-radius: 150px 150px 20px 20px;
+
+    /* border: 2px dashed #9cbcd4; */
+    color: #557a95;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    text-align: center;
+    overflow: hidden;
+}
+.home-img-placeholder > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.image-box-lungs {
+    width: 240px;
+    height: 320px;
+    margin-top: 40px;
+    position: relative;
+}
+
+.home-img-lungs-art {
+    height: 100%;
+
+    background-color: #d1e2ee;
+    border: 2px dashed #9cbcd4;
+    color: #1a365d;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+}
+.home-img-lungs-art > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 992px) {
+    .hero, .about, .dna-promo {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+    .hero-images {
+        justify-content: center;
+        margin-top: 45px;
+    }
+}
+@media (max-width: 600px){
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    .hero-images {
+        flex-direction: column;
+        align-items: center;
+    }
+}

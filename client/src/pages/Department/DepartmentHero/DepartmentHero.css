@@ -1,0 +1,32 @@
+/* Departments Hero Layout */
+.dept-hero {
+    background: linear-gradient(180deg, #e0f2fe 0%, #f3f7fa 100%);
+    padding: 80px 8% 40px 8%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.dept-hero-content {
+    max-width: 600px;
+}
+
+.dept-hero-content h1 {
+    font-size: 44px;
+    color: #0f172a;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.dept-hero-content p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+
+@media (max-width: 480px) {
+    .dept-hero-content h1 {
+        font-size: 32px;
+    }
+}

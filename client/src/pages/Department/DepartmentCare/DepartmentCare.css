@@ -1,0 +1,80 @@
+/* Care Features Section */
+.care-features {
+    background-color: #ffffff;
+    padding: 80px 8%;
+}
+
+.features-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.features-text h2 {
+    font-size: 34px;
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+.features-text p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.check-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.check-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #334155;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.check-icon {
+    background-color: #dcfce7;
+    color: #16a34a;
+    width: 26px;
+    height: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.department-features-img {
+    height: 360px;
+    width: 100%;
+    border-radius: 20px;
+
+    background-color: #d1e2ee;
+    border: 2px dashed #9cbcd4;
+    color: #557a95;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+}
+.department-features-img > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .features-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}

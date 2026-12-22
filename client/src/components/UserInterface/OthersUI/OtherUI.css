@@ -1,0 +1,20 @@
+.section-tag-safe {
+    background: #dcfce7;
+    color: #15803d;
+    
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.section-tag-danger{
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    color: #c0392b;
+    background: #fdecea;
+}

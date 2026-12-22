@@ -4,7 +4,7 @@ require("dotenv").config();
 const connectDB = require("../config/db");
 const User = require("../models/User");
 
-const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "admin@nuvica.med";
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL || "admin@precure.med";
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "Admin@12345";
 
 const run = async () => {
@@ -23,7 +23,7 @@ const run = async () => {
   }
 
   await User.create({
-    fullName: "Nuvica Admin",
+    fullName: "Precure Admin",
     email: ADMIN_EMAIL,
     password: ADMIN_PASSWORD,
     role: "admin",
@@ -32,7 +32,9 @@ const run = async () => {
   console.log("Admin account created:");
   console.log(`  email:    ${ADMIN_EMAIL}`);
   console.log(`  password: ${ADMIN_PASSWORD}`);
-  console.log("Change this password after first login, or set ADMIN_EMAIL / ADMIN_PASSWORD in .env before seeding.");
+  console.log(
+    "Change this password after first login, or set ADMIN_EMAIL / ADMIN_PASSWORD in .env before seeding.",
+  );
   process.exit(0);
 };
 

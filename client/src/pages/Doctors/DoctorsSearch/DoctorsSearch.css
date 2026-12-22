@@ -1,0 +1,65 @@
+/* Dashboard Controls Row */
+.search-dashboard {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 16px;
+    background-color: transparent;
+    margin-bottom: 40px;
+}
+
+.search-input-wrapper {
+    position: relative;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+}
+
+.search-input-wrapper input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 16px 10px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.select-wrapper {
+    position: relative;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+}
+
+.select-wrapper select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 16px;
+    font-size: 14px;
+    color: #334155;
+    appearance: none;
+    cursor: pointer;
+}
+
+.search-icon, .select-arrow {
+    color: #94a3b8;
+    font-weight: bold;
+}
+
+.select-arrow {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+@media (max-width: 850px) {
+    .search-dashboard {
+        grid-template-columns: 1fr;
+    }
+}

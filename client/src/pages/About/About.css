@@ -1,0 +1,21 @@
+@media (max-width: 992px) {
+    .vision-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .about-hero-content h1 {
+        font-size: 36px;
+    }
+    .badge-bottom-right {
+        right: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero-content h1 {
+        font-size: 28px;
+    }
+    .vision-text-side h2 {
+        font-size: 28px;
+    }
+}

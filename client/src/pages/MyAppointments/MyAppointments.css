@@ -1,0 +1,88 @@
+.my-appointments-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+  min-height: 50vh;
+}
+
+.my-appointments-page h1 {
+  margin-bottom: 24px;
+}
+
+.appt-error {
+  color: #c0392b;
+  background: #fdecea;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.appointment-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  background: #fff;
+}
+.appointment-info{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.appointment-info h3 {
+  margin: 0 0 4px;
+}
+
+.appt-spec {
+  color: #666;
+  margin: 0 0 6px;
+}
+
+.appt-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.status-confirmed,
+.status-pending {
+  background: #e6f4ea;
+  color: #1e7e34;
+}
+
+.status-cancelled {
+  color: #c0392b;
+  background: #fdecea;
+}
+
+.status-completed {
+  background: #e8eef7;
+  color: #1a4b8c;
+}
+
+.btn-cancel {
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  background: transparent;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-cancel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,108 @@
+/* Doctors Section */
+.doctors-section {
+    padding: 60px 8%;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 40px;
+}
+.section-header  h2{
+  margin-top: 20px;
+}
+.section-header p {
+    max-width: 400px;
+    color: #64748b;
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+}
+
+.doctor-card {
+    background: white;
+    padding: 12px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+.doctor-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.05);
+    border: 1px solid #2563eb;
+}
+
+.doc-avatar {
+    height: 200px;
+    border-radius: 16px;
+    margin-bottom: 16px;
+}
+.doc-avatar > img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+.doctor-card h3 {
+    margin-bottom: 5px;
+    color: #0f172a;
+}
+
+.doctor-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.social-x {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-x span {
+    background: #f1f5f9;
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 12px;
+    cursor: pointer;
+}
+.doctors-home-status {
+    text-align: center;
+    padding: 30px 0;
+    color: #64748b;
+    font-weight: 600;
+}
+.doctors-home-status.doctors-home-error {
+    color: #dc2626;
+}
+.doc-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.btn-view-doctor {
+    display: inline-block;
+    background-color: #eff6ff;
+    color: #2563eb;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
+    width: 100%;
+}
+.btn-view-doctor:hover{
+    color: #0f172a;
+}
